@@ -10,6 +10,14 @@ Route::get('/about', function () {
     return view('pages.about');
 })->name('about');
 
-Route::get('/post', function () {
-    return view('pages.post');
-})->name('post');
+Route::get('/contact', function () {
+    return view('pages.contact');
+})->name('contact');
+
+Route::get('/products', function () {
+    return view('pages.products');
+})->name('products');
+
+Route::get('/services', function () {
+    return view('pages.services');
+})->name('services');
